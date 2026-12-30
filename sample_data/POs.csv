@@ -1,0 +1,11 @@
+po_number,po_date,expiry_date,channel,warehouse,qty,cancelled,status
+PO8101,2025-09-08,2025-09-18,Quick Commerce A,North,240,,
+PO8102,2025-09-09,2025-09-24,Quick Commerce B,North,180,,
+PO8103,2025-09-09,2025-09-19,Quick Commerce A,South,320,,
+PO8104,2025-09-10,2025-09-14,Quick Commerce A,South,90,,
+PO8105,2025-09-10,2025-09-15,Quick Commerce B,North,150,,
+PO8106,2025-09-11,2025-09-26,Marketplace B,West,400,,
+PO8107,2025-09-11,2025-09-21,Quick Commerce A,North,210,yes,
+PO8108,2025-09-12,2025-09-22,Quick Commerce B,South,130,,
+PO8109,2025-09-12,2025-09-19,Marketplace B,North,60,,
+PO8110,2025-09-15,2025-09-30,Quick Commerce A,West,275,,
